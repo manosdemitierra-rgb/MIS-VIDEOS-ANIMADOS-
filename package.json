@@ -7,6 +7,7 @@
   "dependencies": {
     "@remotion/bundler": "latest",
     "@remotion/cli": "latest",
+    "@remotion/media-utils": "latest",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "remotion": "latest"
